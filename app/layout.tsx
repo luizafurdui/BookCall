@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Luiza Furdui — Freelance",
-  description: "Book a call with me. AI agents, web, and brand work.",
+  title: "Contact Luiza Furdui",
+  description:
+    "Get in touch for website design, development, and motion projects.",
 };
 
 export default function RootLayout({

@@ -11,7 +11,7 @@ const stack = [
 const socials = [
   {
     name: "X / Twitter",
-    href: "https://x.com",
+    href: "https://x.com/luizafurdui",
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">
         <path d="M18.244 2H21.5l-7.5 8.57L23 22h-6.81l-5.34-6.98L4.7 22H1.44l8.02-9.16L1 2h6.95l4.84 6.4L18.24 2Zm-1.19 18h1.83L7.04 4H5.1l11.96 16Z" />
@@ -20,7 +20,7 @@ const socials = [
   },
   {
     name: "Telegram",
-    href: "https://t.me",
+    href: "https://t.me/luizafurdui",
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">
         <path d="M9.78 16.27 9.6 19.9c.27 0 .39-.12.53-.26l1.27-1.21 2.63 1.93c.48.27.83.13.96-.45l1.74-8.14c.16-.74-.27-1.03-.74-.86L4.7 14.5c-.71.28-.7.68-.12.86l2.74.85 6.36-4c.3-.18.57-.08.35.11l-4.25 3.95Z" />
@@ -29,7 +29,7 @@ const socials = [
   },
   {
     name: "LinkedIn",
-    href: "https://linkedin.com",
+    href: "https://www.linkedin.com/in/furdui-luiza/",
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">
         <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75ZM10 9.75h3.83v1.54h.05c.53-1 1.84-2.05 3.79-2.05 4.06 0 4.81 2.67 4.81 6.14V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4V9.75Z" />
@@ -189,6 +189,8 @@ export default function Home() {
                 <a
                   key={s.name}
                   href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex h-8 items-center rounded-full px-2.5 text-xs font-medium text-zinc-500 transition-colors hover:bg-zinc-100 hover:text-zinc-900"
                 >
                   {s.name}
